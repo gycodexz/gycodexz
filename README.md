@@ -16,14 +16,15 @@
 
 ```yaml
 name: Gunjan Panjabi
-role: Second-year IT student, Mumbai
-college: Thadomal Shahani Engineering College
+role: Second Year IT student
+college: Thadomal Shahani Engineering College, Mumbai
 focus:
-  - backend development in Go
-  - cybersecurity and networking
-  - Generative and Agentic AI 
+  - scalable backend development in Go
+  - cybersecurity
+  - Generative and Agentic AI
+  - Networking, OS and DSA in C++
 currently_building: Gadget Guide, a device recommendation app based on real owners' reviews
-teaching: CSE on YouTube, @GATE_Locket
+teaching: CSE on YouTube, @GATE_Locked
 principle: "Understand. Build. Explain and Impart."
 ```
 
@@ -42,10 +43,10 @@ Expected graduation: 2029
 
 ## 🔭 What I'm working on
 
-- 🔴 **Gadget Guide:** a recommendation app for laptops, phones and tablets built on real owners' reviews.
-- 🟢 **Learning:** Generative and Agentic AI, Retrieval-Augmented Generation, System Design and DSA in C++.
-- 🔵 **Practicing:** Kali Linux, Nmap and Metasploit in isolated lab environments.
-
+- **Gadget Guide:** a recommendation app for laptops, phones and tablets built on real owners' reviews.
+- **Learning:** Generative and Agentic AI, Retrieval-Augmented Generation, System Design and DSA in C++.
+- **Practicing:** Kali Linux, Nmap and Metasploit in isolated lab environments.
+- Building **impactful solutions** to real-world problems.
 ---
 
 ## 🧰 Technical skills

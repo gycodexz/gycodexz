@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <code>backend</code> · <code>cybersecurity</code> · <code>operating systems</code> · <code>teaching</code>
+  <code>backend</code> · <code>cybersecurity</code> · <code>Generative AI</code>
 </p>
 
 ---

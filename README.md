@@ -36,7 +36,9 @@ I love getting to the “why” behind how things work, and impart what i learn.
 ## 🎓 Education
 
 **Bachelor of Engineering, Information Technology**
+
 Thadomal Shahani Engineering College, Bandra · University of Mumbai
+
 Expected graduation: 2029
 <!--Add CGPA-->
 

@@ -44,14 +44,6 @@ Expected graduation: 2029
 
 ---
 
-## 🔭 What I'm working on
-
-- **Gadget Guide:** a recommendation app for laptops, phones and tablets built on real owners' reviews.
-- **Learning:** Generative and Agentic AI, Retrieval-Augmented Generation, System Design and DSA in C++.
-- **Practicing:** Kali Linux, Nmap and Metasploit in isolated lab environments.
-- Building **impactful solutions** to real-world problems.
----
-
 ## 🧰 Technical skills
 
 **Programming languages**
@@ -110,7 +102,7 @@ A recommendation app that helps people choose a laptop, phone or tablet using re
 
 ## 📖 Sharing my knowledge
 
-| Topic | Repo | Status |
+| Topic | Repo |
 |---|---|---|
 | JavaScript | [link](https://github.com/YOUR_USERNAME/REPO_NAME) |
 | RAG | [link](https://github.com/YOUR_USERNAME/REPO_NAME) |
@@ -143,20 +135,12 @@ A recommendation app that helps people choose a laptop, phone or tablet using re
 
 ---
 
-## 📊 Contribution activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gycodexz&theme=react-dark&hide_border=true&bg_color=0d1117" alt="Gunjan's GitHub contribution activity graph" width="100%" />
-</p>
-
----
-
 ## 📬 Find me online
 
 <p align="center">
-  <a href="https://github.com/gycodexz"><img src="https://img.shields.io/badge/GitHub-YOUR__USERNAME-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/gunjan-panjabi-2508153aa/"><img src="https://img.shields.io/badge/LinkedIn-Gunjan%20Panjabi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.youtube.com/@GATE_Locked"><img src="https://img.shields.io/badge/YouTube-GATE%20Locked-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://github.com/gycodexz"><img src="https://img.shields.io/badge/GitHub-gycodexz-181717?style=flat-square&logo=github&logoColor=black" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/gunjan-panjabi-2508153aa/"><img src="https://img.shields.io/badge/LinkedIn-Gunjan%20Panjabi-0A66C2?style=flat-square&logo=linkedin&logoColor=blue" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@GATE_Locked"><img src="https://img.shields.io/badge/YouTube-GATE%20Locked-FF0000?style=flat-square&logo=youtube&logoColor=red" alt="YouTube" /></a>
 </p>
 
 <p align="center"><i>Learning and Imparting Something New, Everyday :)</i></p>

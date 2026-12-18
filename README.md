@@ -103,9 +103,9 @@ A recommendation app that helps people choose a laptop, phone or tablet using re
 ## 📖 Sharing my knowledge
 
 | Topic | Repo |
-|---|---|---|
-| JavaScript | [link](https://github.com/YOUR_USERNAME/REPO_NAME) |
-| RAG | [link](https://github.com/YOUR_USERNAME/REPO_NAME) |
+|---|---|
+| JavaScript | [repo](https://github.com/gycodexz/javascript) |
+| RAG | [repo](https://github.com/gycodexz/gen-ai) |
 
 ---
 
@@ -125,7 +125,7 @@ A recommendation app that helps people choose a laptop, phone or tablet using re
 
 ## 📜 Certifications
 
-- **Programming with Google Go Specialization**: University of California, Irvine (Coursera)
+- **Programming with Google Go Specialization**: University of California, Irvine (Coursera) | [Verify](
 - **Build RAG Applications: Get Started**: IBM (Coursera)
 - **Develop Generative AI Applications: Get Started**: IBM (Coursera)
 - **Exploitation and Penetration Testing with Metasploit**: IBM (Coursera)

@@ -14,6 +14,8 @@
 
 ## About
 
+I love getting to the “why” behind how things work, and impart what i learn. I like taking theory, seeing it run as real code, then turning it the type of content others can follow and learn from.
+
 ```yaml
 name: Gunjan Panjabi
 role: Second Year IT student
@@ -28,8 +30,6 @@ currently_building: Gadget Guide, a device recommendation app based on real owne
 teaching: CSE on YouTube, @GATE_Locked
 principle: "Understand. Build. Explain and Impart."
 ```
-
-I love getting to the “why” behind how things work, and impart what i learn. I like taking theory, seeing it run as real code, then turning it the type of content others can follow and learn from.
 
 ---
 
@@ -142,5 +142,7 @@ A recommendation app that helps people choose a laptop, phone or tablet using re
   <a href="https://www.linkedin.com/in/gunjan-panjabi-2508153aa/"><img src="https://img.shields.io/badge/LinkedIn-Gunjan%20Panjabi-0A66C2?style=flat-square&logo=linkedin&logoColor=blue" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@GATE_Locked"><img src="https://img.shields.io/badge/YouTube-GATE%20Locked-FF0000?style=flat-square&logo=youtube&logoColor=red" alt="YouTube" /></a>
 </p>
+
+---
 
 <p align="center"><i>Learning and Imparting Something New, Everyday :)</i></p>

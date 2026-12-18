@@ -22,6 +22,7 @@ focus:
   - scalable backend development in Go
   - cybersecurity
   - Generative and Agentic AI
+  - system design
   - Networking, OS and DSA in C++
 currently_building: Gadget Guide, a device recommendation app based on real owners' reviews
 teaching: CSE on YouTube, @GATE_Locked

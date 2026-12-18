@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Information Technology student building backend skills, exploring security, and learning in public.
+  Information Technology student building backend skills, exploring security, and learning Gen AI.
 </p>
 
 <p align="center">

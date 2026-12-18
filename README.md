@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I’m Gunjan 👋
 
-<!--
-**gycodexz/gycodexz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year IT student at Thadomal Shahani Engineering College, Mumbai. I’m learning to build backend systems, secure them and add AI where it helps.
 
-Here are some ideas to get you started:
+## What I’m working on
+- Rebuilding the backend of a gadget-recommendation app in Go
+- Learning data structures and algorithms in C++
+- Exploring retrieval-augmented generation (RAG)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+**Languages:** Go · Python · JavaScript · C++ · C · SQL · Bash
+**Web:** HTML · CSS
+**Security (learning):** Kali Linux · Nmap · Metasploit
+**Data & AI:** NumPy · pandas · LangChain
+
+## Beyond code
+- Class representative of my batch
+- Documentation lead during my internship at IIT Ropar
+- I teach operating systems for GATE on YouTube: **@GATE_Locked**
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/gunjan-panjabi-2508153aa/)

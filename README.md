@@ -14,7 +14,7 @@
 
 ## About
 
-I love getting to the “why” behind how things work, and impart what i learn. I like taking theory, seeing it run as real code, then turning it the type of content others can follow and learn from.
+I love getting to the “why” behind how things work, and impart what i learn. I like taking theory, seeing it run as real code, then turning it the type of content that can be used in REAL PRODUCTION, and something others can follow and learn from.
 
 ```yaml
 name: Gunjan Panjabi
